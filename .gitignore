@@ -1,0 +1,10 @@
+# Generated Firefox extension packages
+*.zip
+*.xpi
+
+# macOS metadata
+.DS_Store
+
+# Editor state
+.vscode/
+.idea/
